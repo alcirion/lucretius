@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<title>De Rerum Natura — Parallel Latin / English</title><style>
+:root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; }
+* { box-sizing: border-box; }
+body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+h1 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.3rem; }
+.subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 0; }
+.note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); line-height: 1.6; text-align: center; max-width: 760px; margin: 0.6rem auto; }
+nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+nav a:hover { text-decoration: underline; }
+a { color: var(--accent); }
+.verse { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.4rem; row-gap: 0.55rem; margin: 0 0 1.3rem; padding-bottom: 1.3rem; border-bottom: 1px solid var(--border); }
+.verse br { display: none; }
+.verse .num { grid-column: 1; grid-row: 1 / span 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; color: var(--muted); font-size: 0.85em; padding-top: 0.7rem; text-align: right; }
+.verse .latin { grid-column: 2; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.92rem; line-height: 1.55; background: var(--latin-bg); padding: 0.6rem 1rem; border-radius: 6px; }
+.verse .eng { grid-column: 2; font-size: 1.4rem; line-height: 1.65; color: var(--text); padding: 0 0.25rem; }
+.verse.lacuna { color: var(--muted); font-style: italic; }
+.verse.lacuna .latin, .verse.lacuna .eng { color: var(--muted); font-style: italic; }
+p > a[href="#top"] { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+@media (max-width: 700px) { .verse { grid-template-columns: 2rem 1fr; } }
+nav.chs { margin: 2rem 0; }
+nav.chs a { display: inline-block; margin: 0.4rem 0.8rem; font-size: 1.3rem; }
+footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%235a3b5c'/%3E%3Ctext%20x='32'%20y='46'%20font-size='40'%20font-family='Georgia,serif'%20text-anchor='middle'%20fill='%23f4ecd8'%3EL%3C/text%3E%3C/svg%3E"></head>
+<body>
+  <header>
+    <h1>Lucretius — De Rerum Natura</h1>
+    <p class="subtitle">Literal translation from the Latin · Parallel edition</p>
+  </header>
+  <nav class="chs">
+    <a href="chapters/lucretius_ch01.html">1</a>
+    <a href="chapters/lucretius_ch02.html">2</a>
+    <a href="chapters/lucretius_ch03.html">3</a>
+    <a href="chapters/lucretius_ch04.html">4</a>
+    <a href="chapters/lucretius_ch05.html">5</a>
+    <a href="chapters/lucretius_ch06.html">6</a>
+  </nav>
+  <footer>Latin text: The Latin Library edition</footer>
+<script src="corrections.js"></script></body>
+</html>
